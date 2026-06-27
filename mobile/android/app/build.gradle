@@ -4,7 +4,7 @@ android {
     namespace "com.yurucam.exif"
     compileSdkVersion rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.yurucam.exif"
+        applicationId "com.wadd.exif"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 4
